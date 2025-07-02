@@ -1,4 +1,5 @@
-# Grid System
+# ──────  Grid System  ──────
+
 
 This page documents the modular grid system used in the project. It manages grid-based positioning, world-space conversion, unit tracking, and visual debugging.
 
